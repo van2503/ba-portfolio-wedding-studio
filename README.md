@@ -2,8 +2,8 @@
 
 > Dự án cá nhân mô phỏng toàn bộ công việc của một **IT Business Analyst** — từ thu thập yêu cầu đến đặc tả, thiết kế prototype và kiểm thử UAT — cho hệ thống quản lý **cho thuê váy cưới & lịch chụp ảnh** của một studio quy mô nhỏ.
 
-**Tác giả:** [Họ tên của bạn] · **Vai trò:** Business Analyst · **Thời gian:** 12/2026 – 01/2027
-**Liên hệ:** [email] · [LinkedIn]
+**Tác giả:** Trịnh Thị Vân · **Vai trò:** Business Analyst · **Thời gian:**
+**Liên hệ:** trinhvan250305@gmail.
 
 ---
 
