@@ -1,27 +1,38 @@
 # Stakeholder Register — Danh sách các bên liên quan
 
-| Mã tài liệu | WSM-INIT-02 | Phiên bản | 0.1 |
+| Mã tài liệu | WSM-INIT-02 | Phiên bản | 1.0 |
 |---|---|---|---|
-
-> ✏️ *Hướng dẫn: Liệt kê TẤT CẢ những ai bị ảnh hưởng hoặc có quyền quyết định với hệ thống — kể cả người không trực tiếp dùng phần mềm (ví dụ khách hàng của studio).*
->
-> - **Ảnh hưởng (Influence):** quyền quyết định với dự án — Cao / Trung bình / Thấp
-> - **Mức quan tâm (Interest):** dự án tác động đến công việc của họ nhiều hay ít
-> - **Chiến lược:** Ảnh hưởng cao + Quan tâm cao → *Quản lý chặt chẽ*; Ảnh hưởng cao + Quan tâm thấp → *Giữ hài lòng*; Ảnh hưởng thấp + Quan tâm cao → *Thông báo thường xuyên*; Thấp + Thấp → *Theo dõi*
 
 ## 1. Danh sách stakeholder
 
-| ID | Vai trò | Mô tả công việc hiện tại | Mong muốn với hệ thống | Ảnh hưởng | Quan tâm | Chiến lược |
-|---|---|---|---|---|---|---|
-| SH01 | Chủ studio | *Quyết định đầu tư, theo dõi doanh thu* | *Xem doanh thu, tình trạng kinh doanh mọi lúc* | Cao | Cao | Quản lý chặt chẽ |
-| SH02 | Lễ tân / Tư vấn viên | | | | | |
-| SH03 | Thợ ảnh | | | | | |
-| SH04 | Nhân viên kho váy | | | | | |
-| SH05 | Kế toán | | | | | |
-| SH06 | Khách hàng (cô dâu chú rể) | | | | | |
+| ID | Vai trò | Đại diện | Công việc hiện tại | Mong muốn với hệ thống | Ảnh hưởng | Quan tâm | Chiến lược |
+|---|---|---|---|---|---|---|---|
+| SH01 | Chủ studio | Chị Hạnh | Quyết định đầu tư, duyệt giảm giá/ngoại lệ, theo dõi kinh doanh | Xem lịch & doanh thu mọi lúc trên điện thoại; không trùng lịch, không mất váy | Cao | Cao | Quản lý chặt chẽ |
+| SH02 | Lễ tân / Tư vấn viên | Mai | Tư vấn, đặt lịch, ký hợp đồng, thu cọc, giữ giấy tờ khách | Biết ngay lịch trống, váy trống; tạo hợp đồng nhanh | Trung bình | Cao | Thông báo thường xuyên, mời tham gia thiết kế |
+| SH03 | Thợ ảnh | 3 người (2 cố định, 1 CTV) | Nhận lịch qua Zalo, chụp ảnh | Xem lịch cá nhân rõ ràng, không bị trùng | Thấp | Cao | Thông báo thường xuyên |
+| SH04 | Nhân viên kho váy | Lan | Kiểm tra váy, giao nhận giặt, ghi vở | Tra cứu váy nhanh, có căn cứ khi khách tranh cãi | Thấp | Cao | Thông báo thường xuyên, mời tham gia thiết kế |
+| SH05 | Kế toán | Chị Thu (part-time) | Tổng hợp doanh thu cuối tháng, thanh toán tiệm giặt | Số liệu chính xác, không phải dò lại | Trung bình | Trung bình | Giữ hài lòng |
+| SH06 | Chuyên viên trang điểm | 2 người + CTV | Nhận lịch qua Zalo | Xem lịch cá nhân | Thấp | Trung bình | Theo dõi |
+| SH07 | Khách hàng | Cô dâu, chú rể | Đặt lịch, thuê váy, thanh toán | Được xác nhận lịch nhanh, minh bạch chi phí | Thấp | Trung bình | Theo dõi (đại diện qua lễ tân) |
+| SH08 | Tiệm giặt là (đối tác) | Cô Hoa | Nhận giặt váy, gửi hóa đơn cuối tháng | Thủ tục giao nhận đơn giản | Thấp | Thấp | Theo dõi |
 
 ## 2. Ma trận Quyền lực – Quan tâm
 
-> ✏️ *Vẽ ma trận 2x2 trên draw.io, xuất PNG vào `assets/diagrams/stakeholder-matrix.png` rồi chèn ảnh bên dưới.*
-
-<!-- ![Stakeholder Matrix](../../assets/diagrams/stakeholder-matrix.png) -->
+```mermaid
+quadrantChart
+    title Ma tran Quyen luc - Quan tam
+    x-axis Quan tam thap --> Quan tam cao
+    y-axis Anh huong thap --> Anh huong cao
+    quadrant-1 Quan ly chat che
+    quadrant-2 Giu hai long
+    quadrant-3 Theo doi
+    quadrant-4 Thong bao thuong xuyen
+    Chu studio: [0.9, 0.9]
+    Ke toan: [0.45, 0.6]
+    Le tan: [0.85, 0.45]
+    Kho vay: [0.8, 0.3]
+    Tho anh: [0.75, 0.2]
+    Trang diem: [0.55, 0.15]
+    Khach hang: [0.5, 0.1]
+    Tiem giat: [0.2, 0.1]
+```
